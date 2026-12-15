@@ -6,7 +6,7 @@ doi: 10.5281/zenodo.23068752
 date-released: 2026-12-11
 license: MIT
 repository-code: "https://github.com/kishangeo/slate"
-url: "https://slateindia.github.io"
+url: "https://slateindia.vercel.app"
 authors:
   - family-names: Tiwari
     given-names: Kishan

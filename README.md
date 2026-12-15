@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23068752.svg)](https://doi.org/10.5281/zenodo.23068752)
 
-**Open SLATE: https://slateindia.github.io**
+**Open SLATE: https://slateindia.vercel.app**
 
 SLATE is an interactive research platform for landslide susceptibility and rainfall-triggering analysis in India.
 It maps national landslide susceptibility on a 0.05° grid and evaluates rainfall thresholds and machine-learning
